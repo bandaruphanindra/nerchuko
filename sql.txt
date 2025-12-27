@@ -1,0 +1,42 @@
+CREATE TABLE Student(
+id INT,
+name VARCHAR(20),
+);
+
+
+INSERT INTO Students(id,name)
+VALUES (12, 'subbu');
+
+
+SELECT * FROM Student;
+STE name=mahessh
+WHERE id=12;
+
+DELETE FROM Students
+WHERE id=12;
+
+
+id INT PRIMARY KEY
+
+***JOINS***
+
+SELECT Students.name , Marks.course
+FROM Students INNER JOIN Marks
+ON Student.id  = Marks.Student
+
+
+AGREGATE FUNCTION
+
+SELECT COUNT(*) FROM Students;
+SELECT MAX(age) FROM Students;
+SELECT MIN(age) FROM Students;
+SELECT AVG(age) FROM Students;
+SELECT SUM(age) FROM Students;
+
+
+GROUP BY & HAVING
+
+SELECT age, COUNT(*)
+FROM Students
+GROUP BY age
+HAVING COUNT(*) > 1;
